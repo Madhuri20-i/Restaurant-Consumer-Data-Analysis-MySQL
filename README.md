@@ -13,7 +13,7 @@ An end-to-end relational database design and SQL data analysis project examining
 * **`ratings` (1,161 rows):** Review scores on a `0–2` scale (`0 = Poor`, `1 = Okay`, `2 = Great`) across Overall, Food, and Service quality.
 
 ### Entity-Relationship Diagram
-![ER Diagram](er_diagram.png)
+![ER Diagram](ER_Diagram.png)
 
 ---
 
